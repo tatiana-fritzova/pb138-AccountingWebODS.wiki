@@ -23,7 +23,7 @@ Mgr. Luděk Bártek, Ph.D., učo 2154 (zadávateľ)
 
 Tatiana Fritzová, učo 456264 (vedenie projektu, frontend)
 
-Katarína Matúšová, učo 456694 (xml)
+Katarína Matúšová, učo 456694 (XML Schema)
 
 Aneta Moravčíková, učo 456444 (backend/frontend)
 
