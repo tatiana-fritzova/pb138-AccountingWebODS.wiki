@@ -21,7 +21,7 @@ Výsledná aplikace bude distribuována v archívu ve formátu zip, který bude 
 
 Mgr. Luděk Bártek, Ph.D., učo 2154 (zadávateľ)   
 
-Tatiana Fritzová, učo 456264 (vedenie projektu, frontend)
+Tatiana Fritzová, učo 456264 (vedenie teamu, frontend)
 
 Katarína Matúšová, učo 456694 (XML Schema)
 
