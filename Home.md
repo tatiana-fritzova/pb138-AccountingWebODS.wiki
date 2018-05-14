@@ -30,3 +30,6 @@ Samuel Schneider, učo 456193 (backend)
 
 ### Zadávateľ
 Mgr. Luděk Bártek, Ph.D., učo 2154
+
+***
+##Use case diagram![use case diagram](https://raw.githubusercontent.com/tatiana-fritzova/pb138-AccountingWebODS/master/usecase.png)
