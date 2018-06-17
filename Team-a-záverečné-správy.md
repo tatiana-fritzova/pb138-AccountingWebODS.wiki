@@ -10,4 +10,4 @@
 
 ### Aneta Moravčíková, učo 45644
 * aplikačná logika
-* [report]([report](https://github.com/tatiana-fritzova/pb138-AccountingWebODS/tree/master/reports/moravcikova-report.html))
+* [report](https://github.com/tatiana-fritzova/pb138-AccountingWebODS/tree/master/reports/moravcikova-report.html)
