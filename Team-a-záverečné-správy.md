@@ -6,7 +6,7 @@
 
 ### Katarína Matúšová, učo 456694
 * export do PDF formátu
-* [report]([report](pb138-AccountingWebODS/reports/matusova-report.html))
+* [report](https://github.com/tatiana-fritzova/pb138-AccountingWebODS/tree/master/reports/matusova-report.html)
 
 ### Aneta Moravčíková, učo 45644
 * aplikačná logika
