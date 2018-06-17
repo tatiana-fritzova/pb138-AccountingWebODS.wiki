@@ -16,18 +16,6 @@ Ke každé platbě se budou evidovat následující údaje:
 
 Výsledná aplikace bude distribuována v archívu ve formátu zip, který bude obsahovat aplikaci nasazenou do JSP/Sesrvlet kontejneru Jetty.
 
-***
-
-## Team  
-
-Tatiana Fritzová, učo 456264 (vedenie teamu, frontend)
-
-Katarína Matúšová, učo 456694 (XML Schema)
-
-Aneta Moravčíková, učo 456444 (backend/frontend)
-
-Samuel Schneider, učo 456193 (backend)
-
 ### Zadávateľ
 Mgr. Luděk Bártek, Ph.D., učo 2154
 
